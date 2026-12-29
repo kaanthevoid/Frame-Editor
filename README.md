@@ -1,5 +1,3 @@
-# Frame-Editor
-Turn your favorite quotes into aesthetic PNG frames for your GitHub README. 100% vibe-coded
 <div align="center">
 
 # ✨ Quote Frame Generator
@@ -13,21 +11,11 @@ Turn your favorite quotes into aesthetic PNG frames for your GitHub README. 100%
 
 ---
 
-## 🖼️ Examples
-
-Here are some frames generated with this tool:
+## 🖼️ Example
 
 <p align="center">
-  <img src="./frame-card.png" alt="Quote Frame 1" width="45%" />
-  &nbsp;&nbsp;
-  <img src="./frame-card2.png" alt="Quote Frame 2" width="45%" />
+  <img src="./frame-card.png" alt="Quote Frame Example" />
 </p>
-
-*(Eğer görsellerin yan yana değil alt alta tam boyut görünmesini istersen yukarıdaki `<p>` bloğunu silip yerine şunu yazabilirsin:)*
-```markdown
-![Quote Frame 1](./frame-card.png)
-![Quote Frame 2](./frame-card2.png)
-```
 
 ---
 
